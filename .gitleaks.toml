@@ -1,0 +1,7 @@
+title = "gitleaks config"
+
+[allowlist]
+  description = "Allowlist for rhoai-deploy-simple"
+  paths = [
+    '''\.gitleaks\.toml$''',
+  ]

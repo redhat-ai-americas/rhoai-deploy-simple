@@ -1,0 +1,8 @@
+all:
+  vars:
+    ansible_connection: local
+    ansible_python_interpreter: "{{ ansible_playbook_python }}"
+  hosts:
+    my-cluster:
+      k8s_host: "https://api.YOUR_CLUSTER.example.com:6443"
+      k8s_api_key: "YOUR_API_TOKEN"

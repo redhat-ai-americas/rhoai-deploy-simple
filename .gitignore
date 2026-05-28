@@ -1,0 +1,12 @@
+# Real inventory files contain cluster credentials
+ansible/inventory/*.yml
+!ansible/inventory/example.yml
+
+# Python / Ansible artifacts
+*.retry
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store

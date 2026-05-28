@@ -4,6 +4,7 @@
 
 - name: Phase 2 — Apply auth manifests
   ansible.builtin.include_tasks: auth.yml
+  when: configure_auth | bool
 
 - name: Phase 3 — Create namespaces
   ansible.builtin.include_tasks: namespaces.yml

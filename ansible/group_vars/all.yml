@@ -3,6 +3,9 @@ validate_certs: false
 # RHOAI version selection — set this to choose which version to deploy.
 rhoai_version: "3.4"
 
+# Auth toggle — set to false if the cluster already has authentication configured.
+configure_auth: true
+
 # GPU toggle — disabled by default in the simplified deployment.
 enable_gpu: false
 

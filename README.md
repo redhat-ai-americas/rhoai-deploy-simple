@@ -31,7 +31,7 @@ Ansible playbooks to deploy Red Hat OpenShift AI (RHOAI) 3.4 with MCP Catalog an
    oc whoami -t
    ```
 
-3. Generate the htpasswd secret for user authentication:
+3. **If the cluster already has authentication configured**, skip this step and pass `-e configure_auth=false` when running `site.yml`. Otherwise, generate the htpasswd secret for user authentication:
    ```bash
    htpasswd -c -B -b /tmp/htpasswd admin1 YOUR_PASSWORD
 
@@ -46,7 +46,7 @@ Ansible playbooks to deploy Red Hat OpenShift AI (RHOAI) 3.4 with MCP Catalog an
 
 ```bash
 cd ansible
-ansible-playbook site.yml -i inventory/my-cluster.yml
+ansible-playbook site.yml -i inventory/my-cluster.yml              # add -e configure_auth=false if auth is already set up
 ansible-playbook mcp-setup.yml -i inventory/my-cluster.yml
 ansible-playbook model-catalog-setup.yml -i inventory/my-cluster.yml
 ```
